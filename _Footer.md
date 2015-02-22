@@ -1,0 +1,1 @@
+We may not choose you as a contributor. We look if your projects show that you can help with our projects.
